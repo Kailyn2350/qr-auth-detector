@@ -1,0 +1,10 @@
+/moire_images_light
+/originals
+/sample
+/Data
+/output_cells_false
+/output_cells_true
+/False_data
+/True_data
+/results_224_diverse_data_update_aug
+# Note: /Data was removed so generated/processed data folders are not ignored
